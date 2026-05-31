@@ -1,0 +1,38 @@
+{
+  "name": "use-expo-notifications",
+  "version": "0.1.0",
+  "description": "Type-safe React hooks for the full Expo notifications flow: permissions, token, foreground/background handlers, and deep link routing",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "expo-notifications": ">=0.28",
+    "expo-device": ">=6",
+    "react": ">=18",
+    "react-native": ">=0.73"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsup": "^8.0.0",
+    "vitest": "^1.0.0"
+  },
+  "keywords": ["expo", "notifications", "push", "hook", "react-native", "typescript"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daheehwang/use-expo-notifications"
+  }
+}
